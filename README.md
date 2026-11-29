@@ -168,6 +168,7 @@ MCP servers for security operations, forensics, OSINT, threat intelligence and p
 - [Kali Linux MCP images](https://github.com/vxcontrol/kali-linux-image/tree/master/mcp) - Containerized MCP wrappers for penetration testing and security assessment with Nmap, Metasploit, Nuclei, SQLMap and Hashcat; Hydra and John are deliberately not included.
 - :package: [mcp-kali-server](https://www.kali.org/tools/mcp-kali-server/) - Kali-packaged MCP-to-API bridge for running terminal commands and security tools. **Warning:** it runs raw commands, conflicting with the safeguards in Best Practices rule 10; isolate it and use only with explicit authorization.
 - :new: [OSINT MCP Server](https://github.com/badchars/osint-mcp-server) - Multi-source OSINT covering Shodan, VirusTotal, Censys, SecurityTrails, DNS, WHOIS, certificate transparency and BGP.
+- :new: [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene MCP server with secret scanning, destructive-command firewall, mutation scoring and flaky-test detection. By z99wE.
 - :new: [Tengu](https://github.com/rfunix/tengu) - Pentest MCP server integrating numerous tools including Nmap, Metasploit, SQLMap, Nuclei and Hydra.
 - :new: [Threat Intel Toolkit](https://github.com/scottycwilsono/threat-intel-toolkit) - Combines AbuseIPDB, VirusTotal and Shodan IP-enrichment workflows.
 
