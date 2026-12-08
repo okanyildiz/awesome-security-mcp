@@ -162,6 +162,7 @@ MCP servers for security operations, forensics, OSINT, threat intelligence and p
 - :star: [Wazuh MCP Server](https://github.com/gbrigandi/mcp-server-wazuh) - Wazuh alert, agent, vulnerability and indexer/API access for security investigations.
 - :new: [Windows Memory Forensics MCP](https://github.com/0xhackerfren/Windows-Memory-Forensics-MCP) - Memory-dump analysis through Volatility 3, MemProcFS, CLR/SOS and YARA (research/CTF proof of concept; not recommended for production forensic investigations).
 - :new: [World Intelligence MCP](https://github.com/marc-shade/world-intel-mcp) - 160-tool MCP server for cyber-threat and geopolitical OSINT research using real-time global intelligence from free public APIs, with a Qdrant vector store for semantic search.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed hosted MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) providing KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) and isolated spend-only prepaid virtual Visa/Mastercard cards with zero crypto-withdrawal endpoints.
 
 ### Multi-tool security projects
 
