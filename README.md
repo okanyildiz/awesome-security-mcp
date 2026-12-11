@@ -286,6 +286,7 @@ Primary references for the 2026-07-28 protocol revision: [MCP Security Best Prac
 
 ### MCP documentation, tools and directories
 
+- 📘 [AI Agent Security: A Field Manual](https://leanpub.com/agent-security) - Free book (English/Japanese) mapping agent threats to controls, requirements and verification tests, including MCP supply-chain pinning and rug-pull detection (learning resource, not an MCP server).
 - 📚 [Awesome MCP Servers (wong2)](https://github.com/wong2/awesome-mcp-servers) - Community-curated list of MCP servers (another good discovery source).
 - 🧭 [MCP Governance & community](https://github.com/modelcontextprotocol) - Steering-group repositories and community discussions.
 - 🧪 [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Official testing/debugging UI and proxy for MCP servers.
