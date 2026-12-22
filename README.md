@@ -217,6 +217,7 @@ Security-relevant community and vendor MCP servers. General-purpose database, co
 
 ### Application security (AppSec)
 
+- :new: [PatchLabs MCP](https://patchlabs.dev) - Free, no-signup hosted MCP server (proprietary; open-source CLI is Apache-2.0) that checks Supabase/Lovable apps for RLS gaps, exposed keys, risky AI-written code and vulnerable dependencies.
 - :star: [Semgrep MCP](https://github.com/semgrep/semgrep) - Built into the maintained Semgrep CLI via `semgrep mcp`; lets coding agents run security scans directly.
 - :shield: [Snyk MCP](https://github.com/snyk/studio-mcp) - Official `snyk mcp` integration for code, dependency, IaC, container, secret, SBOM and package-health scans.
 - :new: [Snyk SAW MCP](https://github.com/snyk/saw-mcp) - Onboards DAST targets, configures authentication, runs scans and triages findings (official; Probely is now Snyk API & Web).
