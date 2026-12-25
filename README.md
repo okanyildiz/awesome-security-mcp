@@ -279,6 +279,8 @@ Primary references for the 2026-07-28 protocol revision: [MCP Security Best Prac
 
 ### AI security skills & agents (not MCP servers)
 
+- :new: [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Local Python runtime spend firewall and instant kill switch for AI agents backed by deterministic SQLite WAL spend limits, allowlist guards, and scoped tool containment.
+- 
 - :new: [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - Community library of 817 structured cybersecurity skills for AI agents, mapped to six frameworks including MITRE ATT&CK (skills library, not an MCP server). Not affiliated with Anthropic PBC.
 - :new: [Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) - Eight Claude skills for external recon (100+ recon capabilities, secret-regex patterns, dorks, read-only credential validators); a Claude skills pack, not an MCP server.
 - :new: [Gate (Silicon Psyche Labs)](https://github.com/SiliconPsycheLabs/gate) - Cedar-based Claude Code tool-call policy gate and Apache-2.0 Python library. **Warning:** the default shadow mode records without blocking; pre-run blocking requires enforce mode. The hosted plugin sends prompts, tool arguments/results and workspace/session metadata in both modes and keeps a local spool; maintained rule packs are hosted, while local engine use requires user-supplied rules (own project).
