@@ -294,6 +294,7 @@ Primary references for the 2026-07-28 protocol revision: [MCP Security Best Prac
 - 🗂️ [Official MCP Registry](https://registry.modelcontextprotocol.io/) - Server discovery (not a security certification).
 - 🛡️ [OWASP MCP Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) - Concise security checklist for MCP deployments.
 - 📚 [Punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Large community list of MCP servers and clients.
+- 🛡️ [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Security and quality audit for MCP servers, agent skills, and AI agent command rules.
 
 [🔝 Back to top](#awesome-security-mcp)
 
