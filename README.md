@@ -170,6 +170,7 @@ MCP servers for security operations, forensics, OSINT, threat intelligence and p
 - :new: [OSINT MCP Server](https://github.com/badchars/osint-mcp-server) - Multi-source OSINT covering Shodan, VirusTotal, Censys, SecurityTrails, DNS, WHOIS, certificate transparency and BGP.
 - :new: [Tengu](https://github.com/rfunix/tengu) - Pentest MCP server integrating numerous tools including Nmap, Metasploit, SQLMap, Nuclei and Hydra.
 - :new: [Threat Intel Toolkit](https://github.com/scottycwilsono/threat-intel-toolkit) - Combines AbuseIPDB, VirusTotal and Shodan IP-enrichment workflows.
+- :new: [web3-safety-mcp](https://github.com/R7lab/web3-safety-mcp) - MIT-licensed, zero-API-key pure-Python MCP server (stdio, Streamable HTTP, OCI image) combining DexScreener, GoPlus, RugCheck, DeFiLlama and public RPCs for token rug/honeypot audits, wallet risk flags, stablecoin peg monitoring and gas costs across 6 EVM chains and Solana.
 
 [🔝 Back to top](#awesome-security-mcp)
 
