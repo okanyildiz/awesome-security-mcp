@@ -213,6 +213,7 @@ Security-relevant community and vendor MCP servers. General-purpose database, co
 
 - :star: [Auth0 MCP](https://github.com/auth0/auth0-mcp-server) - Official Auth0 Management API integration for applications, Actions, logs and tenant administration.
 - :shield: [HashiCorp Vault MCP](https://github.com/hashicorp/vault-mcp-server) - Official Vault secrets, mounts and PKI operations; requires a trusted local client and careful secret-exposure controls.
+- :new: [Kylrix](https://github.com/Kylrix/kylrix) - AGPL-3.0 local-first workspace and hosted or self-hosted MCP server for persistent agent memory, scoped agent keys and a client-side encrypted secrets vault.
 - :shield: [Okta MCP Server](https://github.com/okta/okta-mcp-server) - Okta-maintained self-hosted server for identity administration through Okta APIs.
 
 ### Application security (AppSec)
