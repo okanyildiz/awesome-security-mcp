@@ -217,6 +217,7 @@ Security-relevant community and vendor MCP servers. General-purpose database, co
 
 ### Application security (AppSec)
 
+- :new: [RemMap](https://github.com/remmapai/remmap) - Local MCP server and CLI that finds AI agent, MCP and skill configs and audits them offline, along with CI workflows and infrastructure files.
 - :star: [Semgrep MCP](https://github.com/semgrep/semgrep) - Built into the maintained Semgrep CLI via `semgrep mcp`; lets coding agents run security scans directly.
 - :shield: [Snyk MCP](https://github.com/snyk/studio-mcp) - Official `snyk mcp` integration for code, dependency, IaC, container, secret, SBOM and package-health scans.
 - :new: [Snyk SAW MCP](https://github.com/snyk/saw-mcp) - Onboards DAST targets, configures authentication, runs scans and triages findings (official; Probely is now Snyk API & Web).
