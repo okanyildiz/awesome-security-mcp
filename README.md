@@ -156,6 +156,7 @@ MCP servers for security operations, forensics, OSINT, threat intelligence and p
 - [TheHive MCP Server](https://github.com/gbrigandi/mcp-server-thehive) - Community TheHive alert, case, observable and incident-response operations.
 - :new: [TheHiveMCP (StrangeBee)](https://github.com/StrangeBeeCorp/TheHiveMCP) - Official TheHiveMCP for alert, case, observable and incident-response operations, with a read-only default.
 - :new: [ThreatConnect MCP](https://github.com/delonius22/threat_connect_mcp) - ThreatConnect v3 case management and intelligence tools with validated writes and read-only generic queries (community, early).
+- :new: [TxGuard](https://github.com/idioma/txguard) - Hosted MCP server that simulates unsigned EVM and Solana transactions and checks tokens for honeypots; MIT license, free checks and optional paid reports (x402).
 - [UpGuard MCP](https://github.com/leroylim/upguard-cyberrisk-mcp-server-nodejs) - UpGuard CyberRisk API integration for security-risk assessment and management (community).
 - [Vectra AI MCP Server](https://github.com/vectra-ai-research/vectra-ai-mcp-server) - Threat investigation, security analysis, visualizations, reports, platform health and response actions (official Vectra).
 - [Velociraptor MCP Server](https://github.com/socfortress/velociraptor-mcp-server) - Velociraptor DFIR querying and investigation workflows.
