@@ -40,6 +40,7 @@ MCP servers for security operations, forensics, OSINT, threat intelligence and p
 
 - :new: [AbuseIPDB MCP (official)](https://www.abuseipdb.com/tutorial/abuseipdb-mcp) - First-party hosted and local MCP server for IP reputation and abuse reports ([source](https://github.com/AbuseIPDB/AbuseIPDB-MCP)); local server is beta/read-only.
 - :new: [Acunetix MCP Server](https://github.com/McxM123/acunetix-mcp-server) - Manages targets, scans, vulnerabilities and reports through Acunetix/Invicti APIs (community).
+- :shield: [AI2ROOT MCP](https://github.com/AI2ROOT/ai2root-mcp) - Read-only CVE, CISA KEV, EPSS and patch-state lookup for AI-stack components and MCP tooling; catalog lookups free, three component scans per install then AI2ROOT Pro.
 - :star: [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) - Binary Ninja plugin, MCP server and bridge for decompilation, disassembly, cross-references, type manipulation and binary editing.
 - :new: [Burp AI Agent / Custom AI Agent](https://github.com/six2dez/burp-ai-agent) - Community Burp Suite extension, now named Custom AI Agent, with MCP access, scoped targets, approval tiers and AI-assisted scanning.
 - [Burp Suite MCP Server](https://portswigger.net/bappstore/9952290f04ed4f628e624d0aa9dccebc) - PortSwigger's Burp extension for web application security testing connects AI clients to Burp through Streamable HTTP, legacy SSE or a stdio proxy, with approval controls ([source](https://github.com/PortSwigger/mcp-server)).
